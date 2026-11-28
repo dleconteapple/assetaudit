@@ -47,6 +47,15 @@ Everything stays on the phone. There is no account, no server and no tracking.
 Text and barcode recognition run on the phone itself. Nothing is sent anywhere for
 processing.
 
+## Try it without your own list
+
+On the Lists screen, tap **Try a Sample List** to load 12 sample assets.
+[SampleBarcodes.pdf](SampleBarcodes.pdf) has their barcodes and serial numbers. Print it, or
+show it on another screen, and scan it with **Quick audit**, **Look up** or **Link**.
+[SampleList.csv](SampleList.csv) is the same list as a file, if you want to try importing
+one. Any other barcode you scan is unknown to the list, so you can try **Link → New item**
+with it.
+
 ## Privacy
 
 AssetAudit does not collect any personal data. Asset lists, records and photos stay on the
