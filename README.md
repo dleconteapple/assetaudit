@@ -1,6 +1,6 @@
 # AssetAudit
 
-AssetAudit is an iPhone, iPad and Android app for auditing field equipment. You load the list
+AssetAudit is an iPhone and iPad app for auditing field equipment. You load the list
 of assets you expect to find. Then you walk the site with the phone, and the camera ticks off
 each item as you find it, by barcode or printed serial number. When you are done, you export
 the result.
@@ -69,7 +69,6 @@ See the [Privacy Policy](PrivacyPolicy.md).
 ## Requirements
 
 - iPhone or iPad with iOS 15.5 or later.
-- Android 7.0 (API 24) or later.
 - A camera is needed for scanning. GPS is optional.
 
 ## Permissions
@@ -90,3 +89,8 @@ purpose, title and non-infringement. The full terms are in the app under
 ## Version
 
 1.0
+
+## Support
+
+Questions, problems or suggestions: e-mail
+[denis.leconte.apple@gmail.com](mailto:denis.leconte.apple@gmail.com).
